@@ -1,0 +1,20 @@
+# PHP
+*.log
+*.cache
+vendor/
+composer.phar
+composer.lock
+
+# Session files
+sessions/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
